@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head>
+<script src="https://cdn.tailwindcss.com"></script>
+</head><body class="bg-black text-white">
+<nav class="bg-zinc-900 p-4">
+    <div class="flex flex-col gap-4 sm:flex-row sm:justify-between sm:items-center">
+
+        <div class="flex justify-between items-center">
+            <h1 class="text-red-600 text-2xl sm:text-3xl font-bold">
+                NOTFLIX
+            </h1>
+        </div>
+
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+
+            <div class="flex gap-4 justify-center sm:justify-start">
+                <a href="index.html" class="hover:text-red-500">Home</a>
+                <a href="movies.html" class="hover:text-red-500">Movies</a>
+                <a href="tv.html" class="hover:text-red-500">TV</a>
+            </div>
+
+            <input
+                id="search"
+                type="text"
+                placeholder="Search..."
+                class="w-full md:w-64 bg-zinc-800 px-4 py-2 rounded outline-none"
+            >
+        </div>
+
+    </div>
+</nav>
+<div id="details"></div>
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/details.js"></script>
+</body></html>
